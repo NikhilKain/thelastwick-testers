@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Last Wick: test the game</title>
+<meta name="description" content="A dark, wordless puzzle platformer for Android. Seven chapters, each with something new hunting you. Apply to test it.">
+<meta property="og:title" content="The Last Wick is looking for testers">
+<meta property="og:description" content="A dark, wordless puzzle platformer for Android. Seven chapters. Apply to test it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nikhilkain.github.io/thelastwick-testers/">
+<meta property="og:image" content="https://nikhilkain.github.io/thelastwick-testers/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17110a">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght,ROND@6..144,400..800,100&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m12 4-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24"><path d="M20 8h-2.81a5.98 5.98 0 0 0-1.82-1.96L17 4.41 15.59 3l-2.17 2.17a6 6 0 0 0-2.83 0L8.41 3 7 4.41l1.62 1.63C7.88 6.55 7.26 7.22 6.81 8H4v2h2.09c-.05.33-.09.66-.09 1v1H4v2h2v1c0 .34.04.67.09 1H4v2h2.81a6 6 0 0 0 10.38 0H20v-2h-2.09c.05-.33.09-.66.09-1v-1h2v-2h-2v-1c0-.34-.04-.67-.09-1H20zm-6 8h-4v-2h4zm0-4h-4v-2h4z"/></symbol>
+  <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9zm3-19a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><path d="M16.5 6v11.5a4 4 0 0 1-8 0V5a2.5 2.5 0 0 1 5 0v10.5a1 1 0 0 1-2 0V6H10v9.5a2.5 2.5 0 0 0 5 0V5a4 4 0 0 0-8 0v12.5a5.5 5.5 0 0 0 11 0V6z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M18 8h-1V6A5 5 0 0 0 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zM9 8V6a3 3 0 0 1 6 0v2z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></symbol>
+</svg>
+
+<div class="app">
+  <header class="top">
+    <button class="brand" type="button" data-open="home" aria-label="The Last Wick, back to the start"><img src="icon.png" alt="" width="36" height="36"><span>The Last Wick</span></button>
+    <svg class="wave" aria-hidden="true"><path class="rest"/><path class="done"/></svg>
+    <div class="count" id="count" aria-live="polite"></div>
+    <button class="btn small" type="button" id="hubtop" data-open="feedback">I'm a tester</button>
+  </header>
+
+  <main class="stage">
+    <div class="art" aria-hidden="true"><div class="spin"><div class="blob"></div></div><div class="photo a"></div><div class="photo b"></div></div>
+
+    <div class="screens">
+      <section class="step" id="s-home">
+        <h1 tabindex="-1">The Last Wick</h1>
+        <p class="lead">She carries the last flame. Everything out there wants it dark. Help us test all seven chapters on Android before release.</p>
+        <div class="row">
+          <button class="btn main xl" type="button" id="apply"><span>Apply to test</span><svg class="i"><use href="#i-next"/></svg></button>
+          <button class="btn xl" type="button" data-film><svg class="i"><use href="#i-play"/></svg>Watch</button>
+        </div>
+      </section>
+
+      <form class="step" id="s-apply-1" novalidate hidden>
+        <h2 tabindex="-1">Who are you?</h2>
+        <p class="lead">We'll use this to tell you if you're picked.</p>
+        <div class="fields">
+          <div class="field"><label for="name">Name</label><input id="name" autocomplete="name" maxlength="60" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" type="email" inputmode="email" autocomplete="email" maxlength="200" required></div>
+        </div>
+      </form>
+
+      <form class="step" id="s-apply-2" novalidate hidden>
+        <h2 tabindex="-1">Where can we find you?</h2>
+        <p class="lead">Telegram is the easiest way for us to send you the game.</p>
+        <div class="fields">
+          <div class="field"><label for="telegram">Telegram username</label><input id="telegram" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="60" placeholder="@username" aria-describedby="tg-help"><small id="tg-help">No Telegram? Leave it empty and we'll email you.</small></div>
+          <div class="field"><label for="place">City and country</label><input id="place" autocomplete="off" maxlength="80" required></div>
+        </div>
+      </form>
+
+      <form class="step" id="s-apply-3" novalidate hidden>
+        <h2 tabindex="-1">What will you play on?</h2>
+        <p class="lead">The game runs on Android phones and tablets.</p>
+        <div class="fields">
+          <div class="field"><label for="device">Phone or tablet model</label><input id="device" autocomplete="off" maxlength="70" placeholder="Pixel 8, Redmi Note 13…" required><small id="device-help" hidden>Filled in from this device. Change it if you'll play on another.</small></div>
+          <fieldset class="chips" id="android" data-need="Choose your Android version."><legend>Android version</legend></fieldset>
+        </div>
+      </form>
+
+      <form class="step" id="s-apply-4" novalidate hidden>
+        <h2 tabindex="-1">How do you play?</h2>
+        <p class="lead">There's no wrong answer. We want all kinds of players.</p>
+        <div class="fields">
+          <fieldset class="chips" id="likes" data-many><legend>Games you like</legend></fieldset>
+          <fieldset class="chips" id="time" data-need="Choose how much time you have."><legend>Time you can give each week</legend></fieldset>
+          <div class="field"><label for="why">Anything else? (optional)</label><textarea id="why" rows="2" maxlength="600"></textarea></div>
+          <label class="check"><input type="checkbox" id="agree"><span class="box"></span><span>I'm 13 or older, and Vythera may keep these details to choose and contact testers. <button type="button" class="link" data-privacy>How we use them</button></span></label>
+          <p class="err" id="agree-err" hidden></p>
+        </div>
+      </form>
+
+      <section class="step" id="s-sent" hidden>
+        <h2 tabindex="-1">Application sent</h2>
+        <p class="lead" id="sent-line"></p>
+        <button class="code" type="button" id="ref"><span></span><svg class="i"><use href="#i-copy"/></svg></button>
+        <div class="row">
+          <button class="btn main" type="button" data-film><svg class="i"><use href="#i-play"/></svg>Watch the video</button>
+          <button class="btn" type="button" id="again">Change my details</button>
+        </div>
+      </section>
+
+      <section class="step" id="s-feedback" hidden>
+        <h2 tabindex="-1">What did you think?</h2>
+        <p class="lead">For testers who have the game. Everything you send goes straight to the developer.</p>
+        <div class="cards">
+          <button type="button" class="pick p1" data-open="review"><svg class="i"><use href="#i-star"/></svg><b>Review</b><span>Rate the game</span></button>
+          <button type="button" class="pick p2" data-open="bug"><svg class="i"><use href="#i-bug"/></svg><b>Bug</b><span>Something broke</span></button>
+          <button type="button" class="pick p3" data-open="idea"><svg class="i"><use href="#i-idea"/></svg><b>Idea</b><span>Request a feature</span></button>
+        </div>
+      </section>
+
+      <form class="step" id="s-review" novalidate hidden>
+        <h2 tabindex="-1">Rate the game</h2>
+        <div class="fields">
+          <fieldset class="stars" id="stars" data-need="Choose 1 to 5 stars."><legend>Your rating</legend></fieldset>
+          <fieldset class="chips" id="reached" data-need="Choose how far you got."><legend>How far did you get?</legend></fieldset>
+          <div class="field"><label for="review">What stood out, good or bad?</label><textarea id="review" rows="4" maxlength="4000" required></textarea></div>
+          <div class="from"></div>
+        </div>
+      </form>
+
+      <form class="step" id="s-bug" novalidate hidden>
+        <h2 tabindex="-1">Report a bug</h2>
+        <div class="fields">
+          <div class="field"><label for="bug">What went wrong?</label><textarea id="bug" rows="4" maxlength="4000" required aria-describedby="bug-help"></textarea><small id="bug-help">What you did, what happened, and what you expected.</small></div>
+          <fieldset class="chips" id="where" data-need="Choose where it happened."><legend>Where did it happen?</legend></fieldset>
+          <div class="field"><label for="bugdevice">Phone and Android version</label><input id="bugdevice" autocomplete="off" maxlength="79" required></div>
+          <div class="drop"><input type="file" id="files" multiple accept="image/*,video/*,.txt,.log,.zip"><label class="btn" for="files"><svg class="i"><use href="#i-clip"/></svg>Add screenshots or video</label><ul id="filelist"></ul></div>
+          <div class="from"></div>
+        </div>
+      </form>
+
+      <form class="step" id="s-idea" novalidate hidden>
+        <h2 tabindex="-1">Share an idea</h2>
+        <div class="fields">
+          <div class="field"><label for="ideatitle">Your idea in a few words</label><input id="ideatitle" autocomplete="off" maxlength="90" required></div>
+          <div class="field"><label for="idea">How would it make the game better?</label><textarea id="idea" rows="4" maxlength="4000" required></textarea></div>
+          <div class="from"></div>
+        </div>
+      </form>
+
+      <section class="step" id="s-thanks" hidden>
+        <h2 tabindex="-1">Got it. Thank you!</h2>
+        <p class="lead" id="thanks-line"></p>
+        <div class="row">
+          <button class="btn main" type="button" data-open="feedback">Send something else</button>
+          <button class="btn" type="button" data-open="home">Back to the start</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <section class="reel" aria-labelledby="reel-h">
+    <h2 id="reel-h">Seven chapters</h2>
+    <ul id="reel" tabindex="0" aria-label="Pictures from each chapter"></ul>
+  </section>
+
+  <nav class="bar" aria-label="Steps"><div>
+    <button class="btn" type="button" id="back" aria-label="Back"><svg class="i"><use href="#i-back"/></svg></button>
+    <button class="btn main" type="button" id="next"><span></span><svg class="i"><use href="#i-next"/></svg><i class="load" aria-hidden="true"></i></button>
+  </div><p id="status" role="alert"></p></nav>
+
+  <footer>Made by Vythera · <button type="button" class="link" data-privacy>Your details</button> · <a href="https://nikhilkain.github.io/thelastwick-privacy/">Game privacy policy</a></footer>
+</div>
+<input type="text" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<noscript><p style="padding:24px">This page needs JavaScript to send your application.</p></noscript>
+
+<dialog id="film" aria-label="Highlights video">
+  <form method="dialog"><span>The Last Wick</span><button class="btn round" aria-label="Close video"><svg class="i"><use href="#i-close"/></svg></button></form>
+  <video controls playsinline preload="none" poster="preview.jpg" src="highlights.mp4"></video>
+</dialog>
+
+<dialog id="privacy" aria-labelledby="privacy-h">
+  <form method="dialog"><span id="privacy-h">Your details</span><button class="btn round" aria-label="Close"><svg class="i"><use href="#i-close"/></svg></button></form>
+  <div class="text">
+    <p>We store what you type here, any files you add, and the country your connection comes from. Only Vythera sees it. We use it to choose testers, send them the game and fix problems.</p>
+    <p>It's kept on Cloudflare, sent over an encrypted connection, and never sold or used for ads. This browser also remembers your details, so you don't have to type them again.</p>
+    <p>To have everything deleted, email <a href="mailto:narzo9990@gmail.com?subject=Delete%20my%20tester%20details">narzo9990@gmail.com</a>. The game isn't meant for children under 13.</p>
+    <button class="btn" type="button" id="forget">Forget me on this browser</button>
+  </div>
+</dialog>
+<script src="site.js"></script>
+</body>
+</html>
